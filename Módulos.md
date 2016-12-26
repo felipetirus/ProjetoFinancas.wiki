@@ -1,12 +1,12 @@
 **Módulos**
 
 
-[Cadastro Despesas](/felipetirus/ProjetoFinancas/wiki/Cadastro-Despesas) - Módulo que irá importar e classificar as despesas.
+1- [Cadastro Despesas](/felipetirus/ProjetoFinancas/wiki/Cadastro-Despesas) - Módulo que irá importar e classificar as despesas.
 
-Cadastro Ganhos
+2- Cadastro Ganhos
 
-Cadastro 
+3- Cadastro 
 
-Painel principal
+4- Painel principal
 
-Relatório Gastos por filtro
+5- Relatório Gastos por filtro
